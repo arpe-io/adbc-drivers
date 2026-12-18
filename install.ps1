@@ -50,6 +50,7 @@ $Registry = [ordered]@{
   arpenz      = @{ display = "ArpeNetezza"; dbms = "IBM Netezza";          lib = "arpenz_adbc_driver"      }
   arpeteradata = @{ display = "ArpeTeradata"; dbms = "Teradata";           lib = "arpeteradata_adbc_driver" }
   arpedb2     = @{ display = "ArpeDb2";     dbms = "IBM Db2";              lib = "arpedb2_adbc_driver"     }
+  arpeinformix = @{ display = "ArpeInformix"; dbms = "IBM Informix";       lib = "arpeinformix_adbc_driver" }
 }
 
 function Write-Info { param([string]$m) Write-Host $m }

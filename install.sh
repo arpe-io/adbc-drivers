@@ -27,6 +27,7 @@ driver_field() {
     arpenz)      _lib=arpenz_adbc_driver;      _display=ArpeNetezza; _dbms="IBM Netezza" ;;
     arpeteradata) _lib=arpeteradata_adbc_driver; _display=ArpeTeradata; _dbms="Teradata" ;;
     arpedb2)     _lib=arpedb2_adbc_driver;     _display=ArpeDb2;     _dbms="IBM Db2" ;;
+    arpeinformix) _lib=arpeinformix_adbc_driver; _display=ArpeInformix; _dbms="IBM Informix" ;;
     *) return 1 ;;
   esac
   case "$2" in
@@ -35,7 +36,7 @@ driver_field() {
     dbms) printf '%s\n' "$_dbms" ;;
   esac
 }
-ALL_DRIVERS="arpemssql arpepgsql arpeoracle arpenz arpeteradata arpedb2"
+ALL_DRIVERS="arpemssql arpepgsql arpeoracle arpenz arpeteradata arpedb2 arpeinformix"
 
 # ---- helpers -----------------------------------------------------------------
 info() { printf '%s\n' "$*" >&2; }

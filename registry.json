@@ -38,6 +38,12 @@
       "dbms": "IBM Db2",
       "lib": "arpedb2_adbc_driver",
       "entrypoint": "AdbcDriverInit"
+    },
+    "arpeinformix": {
+      "display": "ArpeInformix",
+      "dbms": "IBM Informix",
+      "lib": "arpeinformix_adbc_driver",
+      "entrypoint": "AdbcDriverInit"
     }
   }
 }
