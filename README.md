@@ -25,8 +25,9 @@ compatibility, and troubleshooting.
 | IBM Netezza | ArpeNetezza | `arpenz` | ✅ Published |
 | Teradata | ArpeTeradata | `arpeteradata` | ✅ Published |
 | IBM Db2 | ArpeDb2 | `arpedb2` | ✅ Published |
+| IBM Informix | ArpeInformix | `arpeinformix` | ✅ Published |
 
-All six drivers are published for Linux x64 and Windows x64; run
+All seven drivers are published for Linux x64 and Windows x64; run
 `… install.sh --list` for the latest version of each. Each driver's connection
 guide, data-type mapping, and compatibility matrix live on the
 [documentation site](https://adbc-drivers-docs.arpe.io/) —
@@ -35,7 +36,8 @@ guide, data-type mapping, and compatibility matrix live on the
 [ArpeOracle](https://adbc-drivers-docs.arpe.io/drivers/arpeoracle),
 [ArpeNetezza](https://adbc-drivers-docs.arpe.io/drivers/arpenetezza),
 [ArpeTeradata](https://adbc-drivers-docs.arpe.io/drivers/arpeteradata),
-[ArpeDb2](https://adbc-drivers-docs.arpe.io/drivers/arpedb2).
+[ArpeDb2](https://adbc-drivers-docs.arpe.io/drivers/arpedb2),
+[ArpeInformix](https://adbc-drivers-docs.arpe.io/drivers/arpeinformix).
 
 The driver *binaries* are published here as public GitHub Releases and are free
 to download. They are **licence-gated**: a driver requires a valid Arpeio licence

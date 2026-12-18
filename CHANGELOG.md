@@ -10,7 +10,9 @@ reaches users when it is merged there, whether or not a version has been tagged.
 
 ## Unreleased
 
-Nothing yet.
+### Added
+
+- **ArpeInformix** (`arpeinformix`), the driver for IBM Informix.
 
 ## v0.2.3 — 2026-11-25
 
