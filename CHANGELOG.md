@@ -8,7 +8,7 @@ under `<driver>-v<version>` tags; their release notes are on the
 The install one-liners run the installer from the `main` branch, so a change
 reaches users when it is merged there, whether or not a version has been tagged.
 
-## Unreleased
+## v0.2.4 — 2026-12-22
 
 ### Added
 
